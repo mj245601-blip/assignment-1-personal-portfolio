@@ -1,0 +1,91 @@
+.item1 {
+    background-color: darkslateblue;
+    text-align: center;
+}
+.demo {
+    color: aliceblue;
+}
+.parent {
+    background-color: aliceblue;
+   float: left;
+}
+.mm {
+    background-color: rgb(0, 0, 114);
+    color: aliceblue;
+}
+.color {
+    color: rgb(0, 0, 121);
+}
+.one {
+    float: left;
+}
+.clear-fix {
+    clear: both;
+}
+.all-product {
+    background-color: aliceblue;
+}
+.form {
+    color: rgb(1, 1, 179);
+}
+.form1 {
+    color: rgb(1, 1, 216);
+}
+.form2 {
+    color: rgb(1, 1, 211);
+}
+.form3 {
+    color: rgb(2, 2, 204);
+}
+
+.color2 {
+    color: rgb(1, 1, 136);
+}
+.product {
+    background-color: darkgray;
+    width: 24%;
+    display: inline-block;
+}
+.clear-fix {
+    clear: both;
+}
+.child {
+    background-color: aliceblue;
+}
+.color3 {
+    color: rgb(0, 0, 128);
+}
+.child1 {
+    background-color: antiquewhite;
+}
+.color4 {
+    color: rgb(2, 2, 212);
+}
+.child-img {
+    float: left;
+}
+.clear-fix {
+    clear: both;
+}
+.child2 {
+    background-color: antiquewhite;
+}
+.ch-img {
+    float: left;
+}
+.ch1 {
+    color: blue;
+}
+.clear-fix {
+    clear: both;
+}
+.element {
+    background-color: darkslateblue;
+    color: aliceblue;
+}
+.end {
+    background-color: rgb(8, 0, 53);
+    color: blanchedalmond;
+    text-align: center;
+}
+
